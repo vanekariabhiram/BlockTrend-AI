@@ -1,0 +1,16 @@
+
+python-dotenv
+pydantic 
+requests
+pandas
+numpy
+scikit-learn
+tensorflow 
+matplotlib
+plotly
+streamlit
+fastapi
+uvicorn
+transformers
+torch
+tqdm

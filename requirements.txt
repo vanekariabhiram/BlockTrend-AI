@@ -1,0 +1,13 @@
+streamlit
+fastapi
+uvicorn
+pandas
+numpy
+plotly
+scikit-learn
+torch
+textblob
+snscrape
+praw
+requests
+python-dotenv
